@@ -1,0 +1,19 @@
+START HERE
+
+1. Extract this ZIP.
+2. Open the extracted folder.
+3. Double-click run_parkintel.bat
+
+If you prefer PowerShell:
+
+python -m venv venv
+.\venv\Scripts\activate
+python -m pip install -r requirements.txt
+python -m streamlit run app.py
+
+Final demo page order:
+Police Control Room -> Hotspot Map -> Hotspot Detection -> Enforcement Dispatch -> Prediction Lab -> Explainability & H3 -> Submission Brief
+
+Accuracy:
+The model uses XGBoost + H3 + repeat scoring and validates future critical illegal-parking hotspot prediction.
+Do not claim live traffic congestion accuracy.

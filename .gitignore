@@ -1,0 +1,9 @@
+venv/
+.venv/
+__pycache__/
+*.pyc
+*.pkl
+*.dll
+*.zip
+outputs/
+.streamlit/secrets.toml

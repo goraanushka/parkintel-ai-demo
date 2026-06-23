@@ -1,0 +1,11 @@
+ParkIntel AI 2.0 final prototype includes:
+- Police + traffic themed UI
+- Left-side command dashboard
+- XGBoost instead of Random Forest
+- SHAP explainability
+- H3 geospatial indexing
+- Repeat-offender / repeat-pattern scoring
+- Genuine time-based validation metrics
+
+Use the Prediction Lab for the accuracy claim.
+The 90%+ metric is future critical illegal-parking hotspot prediction accuracy, not live congestion accuracy.
